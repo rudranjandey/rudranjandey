@@ -1,4 +1,4 @@
-Hi, I'm Rudranjan Dey! 👋
+# Hi, I'm Rudranjan Dey! 👋
 
 Driven **PGDM Candidate at XIME Bangalore** with a focus on the intersection of **Corporate Finance, Financial Accounting, and Data Analytics**. I specialize in transforming complex financial data into high-stakes strategic insights and audit-ready models.
 
