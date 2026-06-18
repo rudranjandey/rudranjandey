@@ -1,10 +1,21 @@
 # Hi, I'm Rudranjan Dey! 👋
 
-Driven **PGDM Candidate at XIME Bangalore** with a focus on the intersection of **Corporate Finance, Financial Accounting, and Data Analytics**. I specialize in transforming complex financial data into high-stakes strategic insights and audit-ready models.
+---
+### 🚀 About Me
+Driven **PGDM Candidate at XIME Bangalore** with a focus on the intersection of **Corporate Finance, Financial Accounting, and Data Analytics**.
 
 Let's Connect
 - **LinkedIn:** www.linkedin.com/in/rudranjandey
 - **Email:** rudranjandey@gmail.com
+
+### 📊 GitHub Stats
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=rudranjandey&show_icons=true&theme=radical)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rudranjandey&layout=compact&theme=radical)
+
+### 📈 Featured Projects
+- [Institutional Investment Analysis](https://github.com/rudranjandey/Institutional-Investment-Analysis)
+- [Tata Motors Financial Audit](https://github.com/rudranjandey/Tata-Motors-Financial-Audit)
+- [SQL Financial Data Analysis](https://github.com/rudranjandey/SQL-Financial-Data-Analysis)
 
 ## 🌐 Socials:
 [![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/rudranjandey) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/therudranjandey) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/rudranjandey) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:rudranjandey@gmail.com) 
