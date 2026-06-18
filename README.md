@@ -8,10 +8,6 @@ Let's Connect
 - **LinkedIn:** www.linkedin.com/in/rudranjandey
 - **Email:** rudranjandey@gmail.com
 
-### 📊 GitHub Stats
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=rudranjandey&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=rudranjandey&layout=compact&theme=radical)
-
 ### 📈 Featured Projects
 - [Institutional Investment Analysis](https://github.com/rudranjandey/Institutional-Investment-Analysis)
 - [Tata Motors Financial Audit](https://github.com/rudranjandey/Tata-Motors-Financial-Audit)
